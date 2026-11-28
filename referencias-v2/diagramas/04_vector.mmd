@@ -1,0 +1,9 @@
+flowchart TD
+ A([inicio]) --> B[i = 0] --> C{i < 5?}
+ C -- Sí --> D[/leer calificaciones i/] --> E[i = i + 1] --> C
+ C -- No --> F[mayor = calificaciones 0; suma = 0; i = 0] --> G{i < 5?}
+ G -- Sí --> H[Acumular calificación] --> I{calificación > mayor?}
+ I -- Sí --> J[Actualizar mayor] --> K[i = i + 1]
+ I -- No --> K
+ K --> G
+ G -- No --> L[promedio = suma / 5] --> M[/mostrar promedio y mayor/] --> N([fin])

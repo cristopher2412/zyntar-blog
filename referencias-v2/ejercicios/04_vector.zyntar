@@ -1,0 +1,22 @@
+inicio
+    Deci calificaciones[5];
+    Deci suma = 0;
+    Deci promedio;
+    Deci mayor;
+    para ent i en rongo(0, 5) {
+        mostrar("Ingresa una calificacion:");
+        leer(calificaciones[i]);
+    }
+    mayor = calificaciones[0];
+    para ent i en rongo(0, 5) {
+        suma += calificaciones[i];
+        si (calificaciones[i] > mayor) {
+            mayor = calificaciones[i];
+        }
+    }
+    promedio = suma / 5;
+    mostrar("Promedio del grupo:");
+    mostrar(promedio);
+    mostrar("Calificacion mas alta:");
+    mostrar(mayor);
+fin

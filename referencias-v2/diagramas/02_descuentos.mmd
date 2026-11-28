@@ -1,0 +1,10 @@
+flowchart TD
+ A([inicio]) --> B[/leer compra/] --> C{compra > 1000?}
+ C -- Sí --> D[descuento = compra * 0.15]
+ C -- No --> E{compra >= 500?}
+ E -- Sí --> F[descuento = compra * 0.10]
+ E -- No --> G[descuento = 0]
+ D --> H[total = compra - descuento]
+ F --> H
+ G --> H
+ H --> I[/mostrar total/] --> J([fin])

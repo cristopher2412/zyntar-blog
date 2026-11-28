@@ -1,0 +1,18 @@
+inicio
+    Deci compra;
+    Deci descuento = 0;
+    Deci total;
+    mostrar("Ingresa el total de la compra:");
+    leer(compra);
+    si (compra > 1000) {
+        descuento = compra * 0.15;
+    }
+    oh {
+        si (compra >= 500) {
+            descuento = compra * 0.10;
+        }
+    }
+    total = compra - descuento;
+    mostrar("Total a pagar:");
+    mostrar(total);
+fin

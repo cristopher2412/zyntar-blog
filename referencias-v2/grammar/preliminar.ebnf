@@ -1,0 +1,20 @@
+(* Borrador parcial. No utilizar como especificación definitiva. expresion, identificador, destino e instruccion requieren definición completa. *)
+programa = "inicio", { instruccion }, "fin";
+tipo = "ent" | "Deci" | "Wor" | "VF" | "lett";
+declaracion = tipo, identificador, [ "=", expresion ], ";";
+asignacion = identificador, operadorAsignacion, expresion, ";";
+operadorAsignacion = "=" | "+=" | "-=" | "*=" | "/=";
+entrada = "leer", "(", destino, ")", ";";
+salida = "mostrar", "(", expresion, { ",", expresion }, ")", ";";
+bloque = "{", { instruccion }, "}";
+condicional = "si", "(", expresion, ")", bloque, [ "oh", bloque ];
+cicloMientras = "mientras", "(", expresion, ")", bloque;
+cicloPara = "para", "ent", identificador, "en", "rongo", "(", expresion, ",", expresion, ")", bloque;
+interrupcion = "stop", ";";
+(* Funciones: propuesta no confirmada *)
+funcion = "funcion", tipo, identificador, "(", [ parametros ], ")", bloque;
+parametros = parametro, { ",", parametro };
+parametro = tipo, identificador;
+retorno = "back", expresion, ";";
+llamada = identificador, "(", [ argumentos ], ")";
+argumentos = expresion, { ",", expresion };

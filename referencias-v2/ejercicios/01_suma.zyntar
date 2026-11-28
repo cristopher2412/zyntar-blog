@@ -1,0 +1,12 @@
+inicio
+    ent valorUno;
+    ent valorDos;
+    ent sumaTotal;
+    mostrar("Ingresa el primer numero:");
+    leer(valorUno);
+    mostrar("Ingresa el segundo numero:");
+    leer(valorDos);
+    sumaTotal = valorUno + valorDos;
+    mostrar("El resultado es:");
+    mostrar(sumaTotal);
+fin

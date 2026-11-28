@@ -1,0 +1,11 @@
+# Pendientes técnicos y de entrega
+- Recuperar fuente real del validador y documentos definitivos de diez ejercicios; no están incluidos.
+- Cotejar rongo/rango, booleanos, reservadas, comentarios, inicio/fin, paréntesis, stop, oh si, anidación y límite superior.
+- Definir producciones faltantes de EBNF: expresiones, precedencia, destino, instrucción, arreglos y llamadas; revisar funciones, parámetros y alcance.
+- Confirmar tipos especiales, límites, conversiones, asignación de enteros a Deci, división y desbordamientos.
+- Confirmar si existe manejo formal de excepciones; prevención no equivale a captura.
+- Revisar descripción de NOT corregida en borrador y diagramas Python del PDF.
+- Validar cuatro ejemplos y recuperar otros; comentar según sintaxis confirmada; ejecutar solo si existe motor; adjuntar evidencias reales.
+- Completar roles/fotografías del equipo y verificar datos institucionales.
+- Confirmar plataforma autorizada compatible; publicar enlace sin permisos y preparar portada PDF final.
+- Revisar rúbrica de 30 puntos. No confundir 14 secciones redactadas con 100% de cumplimiento.

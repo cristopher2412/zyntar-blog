@@ -1,0 +1,1 @@
+Diagramas conceptuales editables en Mermaid. El autómata es parcial: cualquier transición no permitida rechaza; reconocimiento de reservadas por separado. Los diagramas de programas representan resultados esperados, no ejecución real. Aplicar paleta morada/azul y ofrecer alternativa textual.
