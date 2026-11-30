@@ -22,11 +22,23 @@
     previousHash = window.location.hash;
     send('zyntar:ready');
   });
-  window.addEventListener('hashchange', function () {
+  function notifyRoute() {
     if (window.location.hash !== previousHash) {
       previousHash = window.location.hash;
       send('zyntar:route');
     }
+  }
+  window.addEventListener('hashchange', notifyRoute);
+  window.addEventListener('popstate', notifyRoute);
+  // HashRouter uses the History API, which does not emit hashchange.
+  ['pushState', 'replaceState'].forEach(function (method) {
+    if (!window.history || typeof window.history[method] !== 'function') return;
+    var original = window.history[method];
+    window.history[method] = function () {
+      var value = original.apply(this, arguments);
+      notifyRoute();
+      return value;
+    };
   });
   new MutationObserver(function () { send('zyntar:theme'); }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 })();
